@@ -47,7 +47,7 @@
 
 ## 4 项目架构
 ### 4.1 层级架构图
-![FrameDiagram](/res/FrameDiagram.png)
+[FrameDiagram](/res/FrameDiagram.png)
 
 ### 4.2 流程图
 
