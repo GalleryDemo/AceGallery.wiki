@@ -6,7 +6,13 @@
 | v1.0 | | 创建初稿 | 2019.11.12 |
 
 ## 1 概述
-
+* 组名： A队
+* 成员：
+    * 组长：杨津茏
+    * 副组长：王志明，程祥
+* 项目名称：AceGallery
+* 仓库地址：https://github.com/GalleryDemo/AceGallery
+   
 ## 2 项目背景
 
 ### 2.1 项目背景介绍
@@ -41,7 +47,7 @@
 
 ## 4 项目架构
 ### 4.1 层级架构图
-![FrameDiagram](/res/FrameDiagram.png)
+![FrameDiagram](/res/FrameDiagram.svg)
 
 ### 4.2 流程图
 
